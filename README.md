@@ -1,3 +1,5 @@
+
+
 <div align="center">
   <a href="">
     <img src='assets/readme/logo.svg' alt='ICLR2025_REALLOD_LOGO' width="250px"/><br/>
@@ -68,7 +70,7 @@ This repository contains the official implementation of the following paper:
 1. Clone and enter the repo.
 
    ```shell
-   git@github.com:FishAndWasabi/Real-LOD.git
+   git clone git@github.com:FishAndWasabi/Real-LOD.git
    cd Real-LOD
    ```
 
